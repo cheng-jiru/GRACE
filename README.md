@@ -1,2 +1,2 @@
 # GRACE
-Graph-Reinforced Adaptive Chain Exploration for Multi-Concept Learning Path Recommendation
+Multi-Concept Learning Path Recommendation via Graph-Guided Adaptive Chain Exploration
